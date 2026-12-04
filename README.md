@@ -4,6 +4,9 @@
 
 ---
 
+## Dashboard Preview
+![Enterprise Security Incident BI Dashboard](screenshots/incident_dashboard_original.png)
+
 ## Business Problem
 Regional operations teams often track facility security and safety incidents in disconnected regional Excel exports with inconsistent column schemas and date formats, making executive visibility across regions slow and error-prone.
 
